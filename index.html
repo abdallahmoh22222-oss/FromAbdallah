@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>To Yasmine ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:'Cairo', Arial, sans-serif;
+    background:linear-gradient(to bottom,#ffe6f0,#ffd1dc);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+.box{
+    background:white;
+    max-width:820px;
+    margin:50px auto;
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    display:none;
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+h1{
+    color:#e91e63;
+    margin-bottom:30px;
+    font-size:34px;
+}
+
+p{
+    font-size:18px;
+    line-height:2.2;
+    color:#444;
+    margin-bottom:18px;
+}
+
+.signature{
+    font-size:26px;
+    margin-top:30px;
+    color:#e91e63;
+    font-weight:bold;
+}
+
+.heart{
+    position:fixed;
+    bottom:-40px;
+    font-size:20px;
+    animation:floatUp linear infinite;
+    opacity:0.8;
+    z-index:1;
+}
+
+@keyframes floatUp{
+    0%{transform:translateY(0) scale(1);opacity:0;}
+    10%{opacity:1;}
+    100%{transform:translateY(-110vh) scale(1.3);opacity:0;}
+}
+
+@media(max-width:600px){
+    p{font-size:16px;}
+    h1{font-size:28px;}
+    .signature{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="content">
+<h1>To Yasmine ❤️</h1>
+
+<p>اهلا وسهلا بيكي يا سو عندي رساله مهمه ليكي جدا يا حببتي ❤️</p>
+
+<p>اول حاجه بحبك جدا انتي اغلي شخصيه في حياتي دلوقتي</p>
+
+<p>هفضل جنبك سندك و في ضهرك دايما بحب اشوفك مبسوطه و مرتاحه و سعيده دايما يا حببتي</p>
+
+<p>ببقي مرتاح لما بشوفك كده و ده اللي بسعى ليه دايما يا روحي يا غاليه عليا يا حببتي</p>
+
+<p>انتي الحته الحنينه المسكره الطريه الملبن 😉 اللي في حياتي اللي دايما بهرب ليها عشان افصل معاها من اللي بيحصلي</p>
+
+<p>لو اخترعو اسم جديد للقمر هيبقي اسمك</p>
+
+<p>الكوكب ليه قمر و انا ليا قمري اللي هو انتي</p>
+
+<p>هفضل معاكي عالطول احلا حاجه هنهي بيها السنه انك لسه في حياتي و احلا حاجه هبدأ بيها السنه انتي</p>
+
+<p>يا روحي انا بحبك و هفضل احبك حتي لو الظروف زادت و جت عليا</p>
+
+<p>هفضل عبدالله اللي يسندك</p>
+
+<p>اوعي تنسيني في يوم يا حببتي لانك مش هتتنسي ابدا</p>
+
+<p>يا روحي احب اختم السنه بمسدج ليكي يا ياسمينتي ❤️</p>
+
+<p>و تذكري تحت اي سماء و فوق اي ارض هفضل احبك يا اغلي سو في دنيتي</p>
+
+<p>❤️❤️❤️❤️❤️❤️❤️</p>
+
+<div class="signature">
+Your man: Abody ❤️
+</div>
+</div>
+
+<script>
+let pass = prompt("يا ياسمينتي ❤️ دخّلي كلمة السر");
+
+if(pass==="2212007"){
+    document.getElementById("content").style.display="block";
+    createHearts();
+}else{
+    alert("غلط يا روحي 😘 جربي تاني");
+    location.reload();
+}
+
+function createHearts(){
+    for(let i=0;i<45;i++){
+        let h=document.createElement("div");
+        h.className="heart";
+        h.innerHTML="❤️";
+        h.style.left=Math.random()*100+"vw";
+        h.style.fontSize=(14+Math.random()*26)+"px";
+        h.style.animationDuration=(5+Math.random()*5)+"s";
+        h.style.animationDelay=(Math.random()*5)+"s";
+        document.body.appendChild(h);
+    }
+}
+</script>
+
+</body>
+</html>
